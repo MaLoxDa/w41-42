@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#1f2933] min-h-screen flex items-center justify-center">
+  <div class="bg-[#2b333f] rounded-lg p-8 w-full max-w-md shadow-xl">
+    <h1 class="text-white text-2xl font-bold text-center mb-6">Chat App</h1>
+
+    <div class="flex bg-[#1f252f] rounded-md p-1 mb-6">
+      <button id="tab-login" class="flex-1 py-2 rounded text-sm font-medium transition-colors tab-active">Войти</button>
+      <button id="tab-register" class="flex-1 py-2 rounded text-sm font-medium transition-colors tab-inactive">Регистрация</button>
+    </div>
+
+    <form id="auth-form" class="flex flex-col gap-4">
+      <div id="field-name" class="hidden flex flex-col gap-1">
+        <label class="text-[#9aa4b2] text-xs font-semibold uppercase tracking-wide" for="input-name">Имя</label>
+        <input id="input-name" type="text" class="bg-[#1f252f] text-white rounded px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-[#5865f2]" placeholder="Ваше имя" />
+      </div>
+
+      <div class="flex flex-col gap-1">
+        <label class="text-[#9aa4b2] text-xs font-semibold uppercase tracking-wide" for="input-email">Email</label>
+        <input id="input-email" type="email" class="bg-[#1f252f] text-white rounded px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-[#5865f2]" placeholder="example@mail.com" required />
+      </div>
+
+      <div class="flex flex-col gap-1">
+        <label class="text-[#9aa4b2] text-xs font-semibold uppercase tracking-wide" for="input-password">Пароль</label>
+        <input id="input-password" type="password" class="bg-[#1f252f] text-white rounded px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-[#5865f2]" placeholder="********" required />
+      </div>
+
+      <p id="auth-error" class="hidden text-red-400 text-sm"></p>
+
+      <button id="auth-submit" type="submit" class="bg-[#5865f2] hover:bg-[#4752c4] text-white font-semibold py-2 rounded transition-colors">Войти</button>
+    </form>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/ui.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>
